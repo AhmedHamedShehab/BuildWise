@@ -79,3 +79,22 @@ Model availability, quota, and pricing depend on the Google AI Studio project an
 
 ## Language
 The UI supports Arabic and English.
+
+
+
+## Screenshots
+
+### Main Interface
+![Main Interface](BA881_V6npRIgcMWoagxzgtOHCQMdCQ1_DomrLxFNdYJfdEDboNYKWvfHVdcOLnEHsfrf9rMRR3wy-ZU4MuGZtW2MxAE-eytgzKzU__JZPVSeYEIcAYU9IIVaFB752M4K9cDLgcfqH54PtW3NsBoRIIRFvYcrektp93RB3kePXZuKgKxo4xQKjJFF1qYXBzM.jpg)
+
+### CAD Generation
+![CAD Generation](screenshots/oHxzVIfrc8O9EYL4VbKFat3fKN3p_cZOeR4ESBe37OIJa6rqZIv1eoPCfR1pdGLFjLyacB0LivI4DHC7VO1sEX2FFC5Ikm00d_3MZoSqV1JGWM7UUAIV0058g1-95G5sSNFq6qz3tsveGGUUQMa9d6rxeBfNpOR99BhuKnU8Kcg.jpg)
+
+### 3D Visualization
+![3D Visualization](screenshots/66fT-kieHYXcRl4otEwK8WnIaas1WmOo3yT-dp0tpaiJJVBRL_j8wHWiHoe4fiIwKsLhlwJNlR8uboDlMhI2zjlYVt0TjyYcAdmlc6ZUk0oHQNN0HWTxBeP8-Tcn7DNpKTcAp-ejBTa7Es2bV7VtuCa6YVWgNTQYzhyK3cmy46I.jpg)
+
+### Interior Design
+![Interior Design](screenshots/xua1lsbm8HU_3jiA-_I69PUTRMWqBEJZGB1l98xxx48AsECBuEobeyV7uG9l-rC9rGD01DGX7i0fx5DfXiLNx2Jjry-ZahnshZ9SsHiT0n5Gu0RS7Lai_OIixGSWdmVmooPMBL0OjStlaOuJNzKtnTeHWdKBj5BNDkDiTZwOjxMX8o1xoGHtftCKBEA-BC9I.jpg)
+
+## Demo
+[Watch BuildWise Demo](https://www.tiktok.com/@_ahmedshehabb/video/7716498935765896469?is_from_webapp=1&sender_device=pc)
